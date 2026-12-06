@@ -1,6 +1,8 @@
 # Sum up 6 December's world news in one image
 
 [![make.fun](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/toirant/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard)
+[![reward](https://make.fun/badge/news-image-20261206/toirant/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206)
 
 Entry for the [make.fun bounty "Sum up 6 December's world news in one image"](https://make.fun/bounty/news-image-20261206) ($100, top 50 share).
 
